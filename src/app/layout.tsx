@@ -8,19 +8,19 @@ import { ScrollToTop } from "@/shared/ui";
 import { PwaRegister, IosInstallBanner } from "@/features/pwa";
 
 const inter = Inter({
-  subsets: ["latin", "cyrillic"],
+  subsets: ["latin", "latin-ext", "cyrillic"],
   variable: "--font-inter",
   display: "swap",
 });
 
 const plusJakartaSans = Plus_Jakarta_Sans({
-  subsets: ["latin"],
+  subsets: ["latin", "latin-ext"],
   variable: "--font-plus-jakarta",
   display: "swap",
 });
 
 const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
+  subsets: ["latin", "latin-ext"],
   variable: "--font-jetbrains-mono",
   display: "swap",
 });
@@ -34,18 +34,18 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Fluency Architecture: Разговорный Английский через Лексические Чанки (B2 → C1)",
-  description: "Как говорить готовыми речевыми блоками без зависаний, преодолеть плато B2, обходить забытые слова и звучать естественно как носитель.",
+  title: "Fluency Architecture: Английский и Польский через Лексические Чанки",
+  description: "Интерактивная платформа блочного изучения английского (B2 → C1) и польского с нуля для жизни, магазина и живого общения.",
   openGraph: {
-    title: "Fluency Architecture: Разговорный Английский через Лексические Чанки (B2 → C1)",
-    description: "Как говорить готовыми речевыми блоками без зависаний, преодолеть плато B2, обходить забытые слова и звучать естественно как носитель.",
+    title: "Fluency Architecture: Английский и Польский через Лексические Чанки",
+    description: "Интерактивная платформа блочного изучения английского (B2 → C1) и польского с нуля для жизни, магазина и живого общения.",
     type: "website",
   },
   manifest: "/manifest.webmanifest",
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "Fluency English",
+    title: "Fluency Chunks",
   },
   formatDetection: {
     telephone: false,

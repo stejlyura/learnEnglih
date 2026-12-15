@@ -1,22 +1,28 @@
 "use client";
 
 import React, { useState } from "react";
-import { speakText } from "../lib/speak";
+import { speakText, SpeechLang } from "../lib/speak";
 import { cn } from "@/shared/lib";
 
 interface SpeakButtonProps {
   readonly text: string;
+  readonly lang?: SpeechLang;
   readonly size?: "sm" | "md";
   readonly className?: string;
 }
 
-export function SpeakButton({ text, size = "md", className }: SpeakButtonProps) {
+export function SpeakButton({
+  text,
+  lang = "en",
+  size = "md",
+  className,
+}: SpeakButtonProps) {
   const [isPlaying, setIsPlaying] = useState(false);
 
   const handleSpeak = (e: React.MouseEvent) => {
     e.stopPropagation();
     setIsPlaying(true);
-    speakText(text);
+    speakText(text, undefined, lang);
     setTimeout(() => setIsPlaying(false), 1200);
   };
 

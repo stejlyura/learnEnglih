@@ -3,19 +3,11 @@ export interface NavItem {
   readonly href: string;
   readonly description: string;
   readonly badge?: string;
-  readonly category: "core" | "trainer" | "methodology" | "programming";
+  readonly category: "core" | "trainer" | "methodology" | "polish";
   readonly readTime?: string;
 }
 
-export const NAV_ITEMS: readonly NavItem[] = [
-  {
-    title: "Чанки Программирования",
-    href: "/programming",
-    description: "JS, TS, React, Node.js: механики движка, асинхронные потоки, метатипизация и архитектура хуков.",
-    badge: "Кодинг 💻",
-    category: "programming",
-    readTime: "4 стека",
-  },
+export const ENGLISH_NAV_ITEMS: readonly NavItem[] = [
   {
     title: "Лексические Чанки",
     href: "/longreads?article=chunks",
@@ -116,5 +108,49 @@ export const NAV_ITEMS: readonly NavItem[] = [
     badge: "Лонгриды 📚",
     category: "methodology",
     readTime: "10 материалов",
+  },
+] as const;
+
+export const NAV_ITEMS: readonly NavItem[] = ENGLISH_NAV_ITEMS;
+
+export const POLISH_NAV_ITEMS: readonly NavItem[] = [
+  {
+    title: "Лайфхаки для укр-ру язычных",
+    href: "/polish/lifehacks",
+    description: "Чтение за 3 минуты, ударение, звуковые мосты, 40+ слов-близнецов с украинским, 28 ложных друзей, Pan/Pani и взлом грамматики.",
+    badge: "Старт 0 → 🚀",
+    category: "polish",
+    readTime: "12 мин",
+  },
+  {
+    title: "Магазин, Рынок, Кафе & Еда",
+    href: "/polish/shop-and-cafe",
+    description: "Касса Biedronka/Żabka (расшифровка скороговорки кассира), пекарня, рынок, заказ в кафе, счет, аптека и одежда.",
+    badge: "Выживание 🛒",
+    category: "polish",
+    readTime: "10 мин",
+  },
+  {
+    title: "Живое Общение & Small Talk",
+    href: "/polish/everyday-talk",
+    description: "Знакомство, обычные темы, погода, планы, живые реакции (Jasne, Spoko, Serio?) и фразы спасения, когда не понял.",
+    badge: "Разговор 💬",
+    category: "polish",
+    readTime: "12 мин",
+  },
+  {
+    title: "Город, Транспорт, Быт & Ужонд",
+    href: "/polish/city-and-life",
+    description: "Навигация, билеты, звонки курьеру и Paczkomat, этажи (parter vs 1 piętro), врач, аренда жилья и документы.",
+    badge: "Жизнь в PL 🏙️",
+    category: "polish",
+    readTime: "10 мин",
+  },
+  {
+    title: "Тренажер & База Чанков PL",
+    href: "/polish/learn-chunks",
+    description: "120+ готовых польских фраз с русской транскрипцией, озвучкой pl-PL, поиском, флешкартами и быстрым квизом.",
+    badge: "Интерактив ⚡",
+    category: "trainer",
   },
 ] as const;

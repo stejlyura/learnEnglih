@@ -11,10 +11,17 @@ if (typeof self !== 'undefined' && (self.location.hostname === 'localhost' || se
   });
 }
 
-const CACHE_NAME = 'fluency-chunks-v6';
+const CACHE_NAME = 'fluency-chunks-v7';
 
 const PRECACHE_URLS = [
   '/',
+  '/english',
+  '/polish',
+  '/polish/lifehacks',
+  '/polish/shop-and-cafe',
+  '/polish/everyday-talk',
+  '/polish/city-and-life',
+  '/polish/learn-chunks',
   '/chunks',
   '/dense-structure',
   '/tense-chunks',
@@ -23,6 +30,10 @@ const PRECACHE_URLS = [
   '/fluency-guide',
   '/methodology',
   '/learn-chunks',
+  '/speaking-rules',
+  '/have-chunks',
+  '/discourse-chunks',
+  '/question-conditional-chunks',
   '/longreads',
   '/longreads/native-brain',
   '/longreads/memory-consolidation',
